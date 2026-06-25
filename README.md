@@ -1,4 +1,4 @@
-# Residential Proxy Provider Comparison
+# Residential Proxy Providers
 
 A neutral resource for comparing residential proxy providers based on features, proxy types, common use cases, and benchmark methodology.
 
